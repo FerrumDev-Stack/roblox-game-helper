@@ -1,4 +1,4 @@
-# assets/icons — chunky icon specs to import into Roblox
+# assets/icons - chunky icon specs to import into Roblox
 
 > This skill ships **`.md` files only**. The images themselves must be created/imported
 > (image generator, icon kit, or drawing), uploaded to Studio (Creator Dashboard → Decals/Images),
