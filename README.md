@@ -1,4 +1,4 @@
-# roblox-game-helper — Claude / OpenCode Skill
+# roblox-game-helper - Claude Skill
 
 A skill specialized in complete Roblox game creation in Luau, "Low-Poly Studs & Cartoon Chunky" art direction. **All files are `.md`**; Luau code lives in ` ```lua ` blocks inside the Markdown files.
 
